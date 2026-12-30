@@ -1,6 +1,5 @@
 import pygame
 import random
-
 from player import Player
 from enemy import Enemy
 from coin import Coin

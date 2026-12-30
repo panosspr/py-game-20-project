@@ -1,5 +1,4 @@
 import pygame
-
 class Player:
     def __init__(self, x, y):
         self.x = x
@@ -30,4 +29,14 @@ class Player:
             screen,
             self.color,
             (self.x, self.y, self.width, self.height)
+        )
+        pygame.draw.circle(screen, (0, 0, 0), (self.x + 15, self.y + 18), 5)
+        pygame.draw.circle(screen, (0, 0, 0), (self.x + 35, self.y + 18), 5)
+        pygame.draw.arc(
+            screen,
+            (0, 0, 0),
+            (self.x + 12, self.y + 25, 26, 18),
+            3.14,
+            0,
+            2
         )
